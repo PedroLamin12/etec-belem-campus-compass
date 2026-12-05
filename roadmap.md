@@ -5,7 +5,7 @@
 - [x] Adicionar caminhada guiada por etapas e celebração de check-ins sem duplicar XP.
 - [x] Transformar Missões em passaporte de descobertas e harmonizar as demais telas.
 - [x] Verificar matrícula, Lab 1, mapas, personagem, missões persistidas, acessibilidade e celulares.
-- [ ] Revisar novamente todas as telas e o fluxo de matrícula em celular, nos modos claro e escuro.
-- [ ] Configurar o projeto Android e gerar um APK instalável do Tour ETEC Belém.
-- [ ] Validar o pacote APK e entregar o arquivo com instruções simples de instalação.
-- [ ] Publicar a versão atual revisada autorizada por Jota para o APK abrir as correções recentes.
+- [x] Revisar novamente todas as telas e o fluxo de matrícula em celular, nos modos claro e escuro.
+- [x] Configurar o projeto Android e gerar um APK instalável do Tour ETEC Belém.
+- [x] Validar o pacote APK e entregar o arquivo com instruções simples de instalação.
+- [x] Publicar a versão atual revisada autorizada por Jota para o APK abrir as correções recentes.
