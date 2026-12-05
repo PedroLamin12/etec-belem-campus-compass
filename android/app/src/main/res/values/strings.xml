@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tour ETEC Belém</string>
+    <string name="title_activity_main">Tour ETEC Belém</string>
+    <string name="package_name">br.etec.parquebelem.tour</string>
+    <string name="custom_url_scheme">br.etec.parquebelem.tour</string>
+</resources>

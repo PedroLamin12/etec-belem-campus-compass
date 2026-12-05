@@ -1,4 +1,4 @@
-# Etec Belem Campus Compass
+# Tour ETEC Belém
 
 Criar o aplicativo mobile "Tour ETEC Belém" para a ETEC Parque Belém com base na atividade prática de Programação Mobile do Prof. Juliano Ratusznei.
 
@@ -43,3 +43,18 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## APK Android
+
+O pacote Android usa Capacitor 8 e abre a URL pública do Tour. Como o app é renderizado no servidor, o APK precisa de internet; ele não é uma cópia offline do campus.
+
+Requisitos de compilação: Node.js 22 ou superior, JDK 21 e Android SDK 36.
+
+```sh
+bun install
+bunx cap sync android
+cd android
+./gradlew assembleDebug
+```
+
+O APK instalável de teste fica em `android/app/build/outputs/apk/debug/app-debug.apk`. Antes de montar uma nova versão para outra pessoa, publique as mudanças do site e execute `bunx cap sync android` novamente.

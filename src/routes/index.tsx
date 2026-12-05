@@ -15,6 +15,13 @@ export const Route = createFileRoute("/")({
         name: "description",
         content: "Guia oficial de navegação do campus da ETEC Parque Belém.",
       },
+      { property: "og:title", content: "Tour ETEC Parque Belém — Guia do Campus" },
+      {
+        property: "og:description",
+        content: "Explore 15 ambientes, consulte o mapa e trace rotas pela ETEC Parque Belém.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: HomePage,
@@ -49,7 +56,9 @@ export function HomePage() {
   }, [query]);
 
   const activeFilter = filters.find((item) => item.label === filter);
-  const filterIds = activeFilter?.ids ? new Set(activeFilter.ids) : undefined;
+  const filterIds: Set<string> | undefined = activeFilter?.ids
+    ? new Set<string>(activeFilter.ids)
+    : undefined;
 
   const sections = campusGroups
     .map((group) => {
@@ -63,7 +72,7 @@ export function HomePage() {
           .map((id) => placeById(id))
           .filter(
             (place): place is Place =>
-              Boolean(place) &&
+              place !== undefined &&
               (!matchingIds || matchingIds.has(place.id)) &&
               (!filterIds || filterIds.has(place.id)),
           ),
@@ -186,6 +195,7 @@ export function HomePage() {
                   const level = levelLabel[node.level];
                   return (
                     <Link
+                      key={place.id}
                       to="/ambientes/$id"
                       params={{ id: place.id }}
                       className="tap flex items-center gap-3 rounded-2xl border border-border/40 bg-card p-2.5 shadow-sm transition-all active:scale-[0.99]"

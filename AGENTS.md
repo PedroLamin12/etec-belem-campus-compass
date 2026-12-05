@@ -33,7 +33,7 @@ use the editor.
 - Store building identity and confirmed floors on map nodes; access-only nodes describe the ground-floor entry rather than inventing a destination floor. Shared location and signed floor-transition helpers keep maps, place cards, and both directions of routes consistent.
 - Use verified real photos; when only an exterior or corridor is available, retain a contextual photo caption so it is not presented as the destination's interior.
 - Mission progress is device-local (localStorage via `src/data/progress.ts`); no backend is used.
-- Android APK uses Capacitor (`capacitor.config.ts`) pointing at the published URL, because the app is SSR and has no static export.
+- Android APK uses Capacitor 8 (`capacitor.config.ts`) pointing at the published URL, because the app is SSR and has no static export; build the native wrapper with JDK 21 and Android SDK 36, and keep its internet requirement explicit.
 - Share schematic/satellite switching through `SchoolMap` and render uploaded aerial media in `SatelliteMap`; satellite points represent building footprints rather than verified indoor coordinates, so floor-aware walking directions remain authoritative.
 - Keep rear-room footprint sizes in school data and reuse them in the schematic so map geometry and location rules cannot diverge.
 - Render reusable environment feed cards through `PlaceFeed` so real-photo captions, numbering, and route actions stay consistent between home search and the catalog.

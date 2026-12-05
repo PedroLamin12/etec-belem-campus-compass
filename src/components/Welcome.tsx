@@ -18,6 +18,7 @@ const actions = [
     description: "Consulte a planta interativa e os pontos de interesse.",
     icon: Map,
     to: "/mapa" as const,
+    search: {},
   },
 ];
 
@@ -65,7 +66,7 @@ export function Welcome({ onDone }: { onDone: () => void }) {
               >
                 <Link
                   to={action.to}
-                  search={"search" in action ? action.search : undefined}
+                  search={action.search}
                   className="tap"
                 >
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15">
